@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udemy Certificate Clone</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* General Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* Lighter background to make the certificate stand out */
+            background-color: #E0E0E0; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'DM Sans', sans-serif;
+            color: #1c1d1f;
+        }
+
+        /* Certificate Container */
+        .certificate-container {
+            background-color: #f0f2f5; /* Udemy's specific off-white background */
+            
+            width: 1000px; 
+            min-height: 700px;
+            
+            /* Large padding to match the original image */
+            padding: 80px 90px;
+            
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 60px;
+        }
+
+        .logo img {
+            width: 160px;
+            display: block;
+        }
+
+        .meta-data {
+            text-align: right;
+            font-size: 11px;
+            color: #6a6f73;
+            line-height: 1.7;
+            font-weight: 500;
+        }
+
+        /* Content Section */
+        .content {
+            /* No margin bottom, letting the spacer handle the gap */
+        }
+
+        .cert-label {
+            text-transform: uppercase;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            color: #6a6f73;
+            margin-bottom: 15px;
+        }
+
+        .course-title {
+            /* Serif font for title */
+            font-family: 'DM SANS', Times, serif; 
+            font-size: 56px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            color: #1c1d1f;
+            max-width: 90%;
+        }
+
+        .instructor-line {
+            font-size: 16px;
+            color: #1c1d1f;
+        }
+
+        .instructor-label {
+            color: #6a6f73;
+            margin-right: 5px;
+        }
+
+        .instructor-name {
+            font-weight: 700;
+        }
+
+        /* Spacer to push footer to the bottom */
+        .spacer {
+            flex-grow: 1;
+        }
+
+        /* Footer Section */
+        .recipient-section {
+            /* Pushed to bottom by the spacer */
+        }
+
+        .recipient-name {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #1c1d1f;
+        }
+
+        .course-details {
+            font-size: 15px;
+            color: #1c1d1f;
+            line-height: 1.5;
+        }
+
+        .detail-row {
+            display: flex;
+            align-items: center;
+        }
+
+        .detail-label {
+            font-weight: 400;
+            margin-right: 5px;
+        }
+
+        .detail-value {
+            font-weight: 700;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="certificate-container">
+        <div class="header">
+            <div class="logo">
+                <img src="https://www.udemy.com/staticx/udemy/images/v7/logo-udemy.svg" alt="Udemy Logo">
+            </div>
+
+            <div class="meta-data">
+                <p>Certificate no: UC-3c93cca4-3902-42c1-a1ca-a0a5d687ef56</p>
+                <p>Certificate url: ude.my/UC-3c93cca4-3902-42c1-a1ca-a0a5d687ef56</p>
+                <p>Reference Number: 0004</p>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="cert-label">Certificate of Completion</div>
+            <h1 class="course-title">The Complete SQL <br> Bootcamp (30 Hours) : <br> Go from Zero to Hero</h1>
+            <div class="instructor-line">
+                <span class="instructor-label">Instructors</span>
+                <span class="instructor-name">Baraa Khatib Salkini</span>
+            </div>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="recipient-section">
+            <h2 class="recipient-name">Aditya Kumar Barai</h2>
+            <div class="course-details">
+                <div class="detail-row">
+                    <span class="detail-label">Date</span>
+                    <span class="detail-value">Dec 26, 2025</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Length</span>
+                    <span class="detail-value">29 total hours</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
